@@ -1,0 +1,5 @@
+{
+  "name": "Google SERP Checker Tool",
+  "description": "An advanced tool to check Google Search Engine Results Pages (SERP) for any keyword, in any location, on any device. It provides detailed insights including rankings, titles, URLs, and detects SERP features, with options to highlight your domain and export results.",
+  "requestFramePermissions": []
+}
